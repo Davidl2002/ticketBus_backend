@@ -142,7 +142,7 @@ router.get('/drivers', protectRoute_middleware_1.default, users_controllers_1.ge
  *       500:
  *         description: Error interno del servidor.
  */
-router.post('/signUp', protectRoute_middleware_1.default, users_controllers_1.registerAndSendEmail);
+router.post('/signUp', users_controllers_1.registerAndSendEmail);
 router.post('/signUp/admin', users_controllers_1.registerAndSendEmail);
 /**
  * @swagger

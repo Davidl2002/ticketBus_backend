@@ -141,7 +141,7 @@ router.get('/drivers', protectRoute ,getDrivers);
  *       500:
  *         description: Error interno del servidor.
  */
-router.post('/signUp', protectRoute,registerAndSendEmail);
+router.post('/signUp', registerAndSendEmail);
 router.post('/signUp/admin' ,registerAndSendEmail);
 /**
  * @swagger
